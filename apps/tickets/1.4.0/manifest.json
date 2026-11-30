@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "app": {
+    "id": "tickets",
+    "name": "Tickets",
+    "version": "1.4.0",
+    "role": "Préparer des tickets, les publier dans ClickUp et suivre leur statut",
+    "icon": "ticket",
+    "color": "#ee9a4d",
+    "prefix": "tk",
+    "aiLevel": 1,
+    "sensitivity": "normal",
+    "platforms": {
+      "computer": "full",
+      "phone": "no"
+    },
+    "dataFolders": [
+      "Notes",
+      "Fonds"
+    ],
+    "keepOnUpdate": [
+      "Système/réglages.json",
+      "Système/apparence.json"
+    ],
+    "properties": {
+      "type": "text",
+      "modele": "text",
+      "statut": "text",
+      "clickup": "text",
+      "reunion": "text",
+      "analyse": "text"
+    },
+    "requires": {
+      "plugins": [
+        "majord"
+      ],
+      "tools": [],
+      "secrets": [
+        "clickup"
+      ]
+    },
+    "permissions": [
+      "reseau",
+      "ouverture-externe"
+    ],
+    "obsidianChanges": [],
+    "design": "default",
+    "view": "Système/Scripts/vue.js",
+    "engine": ">=0.47.0",
+    "api": "2",
+    "origin": {
+      "catalogue": null,
+      "installedVersion": null
+    }
+  },
+  "files": {
+    "CLAUDE.md": "321d9c7cb05a1d1463e00d09dab04ebd97e09c9c7ad8f22eddf87f1efcf1eacd",
+    "Système/Modèles/Ticket bug.md": "81a56ade486ab336d923ee2f4d4051e72a1f578c9561cf780f937a5fc1c7189b",
+    "Système/Modèles/Ticket décision.md": "f8a3dcecae3e3011d203a13c7eec02ce56b833d42527c08dc3f7334acd16609b",
+    "Système/Modèles/Ticket technique.md": "232c2326a63d8b456c00d6675df5bb536ea64ee8c460bf5ba464332df9cdb718",
+    "Système/Scripts/vue.js": "dbb6a3d49ee42a9c85c777d4d5deea6187ea50a73bed1abe9b5b3363af91ecdd",
+    "Système/Tests/tests.js": "1b03796251c004bb9dd18b4aae5d786f0f12a046c13f81ba3b80b5c6e0378886",
+    "Tickets.md": "4d254bfbfec8d4c834c1f66f339e5f7712f2e783f9e46100cf5117b6991d0c30",
+    "app.json": "3cbe744bbf22ba848456d30573010f507b0b86c46c171600f06ae04edef93a95"
+  },
+  "zip": {
+    "sha256": "147810eb8ea7ca57f79e20ab89843205008ee93cb1a7a3187e789d631f41000c",
+    "size": 26780
+  },
+  "settingsIncluded": false,
+  "changes": "current Majord look: `Cadre` + `Navigation` + `Panneau` replace the hand-built sidebar and cards, state colours moved to engine tokens, `engine` >= 0.47.0. No behaviour change",
+  "publishedAt": "2026-11-30T10:55:16.451Z",
+  "editor": "proprietaire"
+}

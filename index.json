@@ -1,6 +1,20 @@
 {
   "format": 1,
   "catalogue": "mes-applications",
-  "updatedAt": "2026-11-30T10:54:04.773Z",
-  "apps": {}
+  "updatedAt": "2026-11-30T10:55:16.451Z",
+  "apps": {
+    "tickets": {
+      "name": "Tickets",
+      "role": "Préparer des tickets, les publier dans ClickUp et suivre leur statut",
+      "icon": "ticket",
+      "color": "#ee9a4d",
+      "latest": "1.4.0",
+      "versions": {
+        "1.4.0": {
+          "manifest": "d7a8c0ec9d00e979a088314f44ca7fd32f319240d8ff93c7009c1e6e8d9a1997",
+          "publishedAt": "2026-11-30T10:55:16.451Z"
+        }
+      }
+    }
+  }
 }
