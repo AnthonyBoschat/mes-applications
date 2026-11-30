@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "editors": [
+    {
+      "id": "proprietaire",
+      "name": "Mes applications",
+      "key": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "Y9EA3jEoKXh7dNAWSHS202nvPOVE-yym5piyAOttTTU",
+        "y": "8lppO2Iej42O5JXGVauZtx8s9L5-PuOKSmm2BL7sQFQ"
+      }
+    }
+  ]
+}

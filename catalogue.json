@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "mes-applications",
+  "name": "Mes applications",
+  "ownerKey": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "Y9EA3jEoKXh7dNAWSHS202nvPOVE-yym5piyAOttTTU",
+    "y": "8lppO2Iej42O5JXGVauZtx8s9L5-PuOKSmm2BL7sQFQ"
+  },
+  "createdAt": "2026-11-30T10:54:04.773Z"
+}
